@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ذكرياتنا</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #ffe6f0;
+    color: #333;
+    padding: 20px;
+  }
+  #secret {
+    display: none;
+    margin-top: 20px;
+  }
+  input, button {
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+  }
+  img {
+    margin-top: 15px;
+    border-radius: 10px;
+  }
+</style>
+<script>
+function checkPassword() {
+  var password = document.getElementById("pass").value;
+  if (password === "love123") { // غير الباسورد هنا لو عايز
+    document.getElementById("secret").style.display = "block";
+  } else {
+    alert("كلمة سر خطأ!");
+  }
+}
+</script>
+</head>
+<body>
+
+<h1>❤️ ذكرياتنا ❤️</h1>
+<p>صفحة سرية تجمع ذكرياتنا الجميلة</p>
+
+<h3>أدخل كلمة السر للمتابعة:</h3>
+<input type="password" id="pass" placeholder="كلمة السر">
+<button onclick="checkPassword()">ادخل</button>
+
+<div id="secret">
+  <h2>📅 أول يوم اتقابلنا:</h2>
+  <p>10 / 5 / 2024</p>
+
+  <h2>💌 رسالة خاصة:</h2>
+  <p>أجمل حاجة حصلتلي في حياتي ❤️</p>
+
+  <h2>🖼️ صورة مميزة:</h2>
+  <img src="photo.jpg" width="300">
+
+  <h2>🎵 أغنيتنا:</h2>
+  <audio controls>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+</body>
+</html>
